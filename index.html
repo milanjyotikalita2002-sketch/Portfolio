@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" data-motion="on">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Milan Kalita — Product Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<!-- Fluid Glass cursor (hover over hero name) -->
+<svg class="fluid-glass-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="fluid-glass-filter" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.009 0.013" numOctaves="2" seed="7" result="noise">
+      <animate attributeName="baseFrequency" dur="16s" values="0.009 0.013;0.014 0.008;0.009 0.013" repeatCount="indefinite" />
+      <animate attributeName="seed" dur="22s" values="7;18;7" repeatCount="indefinite" />
+    </feTurbulence>
+    <feGaussianBlur in="noise" stdDeviation="1.1" result="softnoise" />
+    <feDisplacementMap in="SourceGraphic" in2="softnoise" scale="46" xChannelSelector="R" yChannelSelector="G" />
+  </filter>
+</svg>
+<div class="fluid-glass" id="fluidGlass" aria-hidden="true">
+  <span class="fluid-glass__edge"></span>
+  <span class="fluid-glass__spec fluid-glass__spec--a"></span>
+  <span class="fluid-glass__spec fluid-glass__spec--b"></span>
+  <span class="fluid-glass__spec fluid-glass__spec--c"></span>
+</div>
+
+<!-- ===================== NAV ===================== -->
+<nav class="topnav is-hidden" id="topnav" aria-label="Primary">
+  <a href="#hero" class="topnav__brand">Milan Kalita</a>
+  <div class="topnav__links">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="hero" data-screen-label="Hero">
+  <nav class="hero__nav" aria-label="Hero">
+    <a class="pill" href="#hero"><span class="dot"></span>Home</a>
+    <a class="pill" href="#about">About</a>
+    <a class="pill" href="#work">Work</a>
+    <a class="pill" href="#contact">Contact</a>
+  </nav>
+  <div class="hero__top">
+    <h1 class="hero__name">
+      <span class="word"><span>Milan</span></span>
+      <span class="word"><span>KALITA.</span></span>
+    </h1>
+  </div>
+  <div class="hero__intro">
+    <p class="hero__statement">
+      <span class="lead">I'm Milan Kalita, a product designer</span> creating thoughtful products and experiences through research, innovation, and human-centered design.
+    </p>
+  </div>
+  <div class="hero__scroll"><span class="bar"></span>Scroll</div>
+</header>
+
+<!-- ===================== WORK ===================== -->
+<section class="section section--dark" id="work" data-screen-label="Selected Projects">
+  <div class="inner">
+    <div class="work__head reveal">
+      <h2 class="section-title">Selected
+Projects.</h2>
+      <span class="work__count">Featured  Projects /  2021—2026</span>
+    </div>
+    <div class="work__grid">
+
+      <article class="project reveal" data-d="1">
+        <div class="project__meta">
+          <h3 class="project__title">SmileO.</h3>
+          <div class="project__tags"><span class="tag">Product</span><span class="tag">2025</span></div>
+        </div>
+        <div class="project__frame">
+          <image-slot id="proj-1" placeholder="Double-click to add image" fit="cover"></image-slot>
+          <a class="project__overlay" href="case-study.html?p=smileo"><span class="project__view">View project →</span></a>
+        </div>
+      </article>
+
+      <article class="project reveal" data-d="2">
+        <div class="project__meta">
+          <h3 class="project__title">Reme.</h3>
+          <div class="project__tags"><span class="tag">Product</span><span class="tag">2024</span></div>
+        </div>
+        <div class="project__frame">
+          <image-slot id="proj-2" placeholder="Double-click to add image" fit="cover"></image-slot>
+          <a class="project__overlay" href="case-study.html?p=reme"><span class="project__view">View project →</span></a>
+        </div>
+      </article>
+
+      <article class="project reveal" data-d="1">
+        <div class="project__meta">
+          <h3 class="project__title">Soil Testing Kit</h3>
+          <div class="project__tags"><span class="tag">Group Project</span><span class="tag">2025</span></div>
+        </div>
+        <div class="project__frame">
+          <image-slot id="proj-3" placeholder="Double-click to add image" fit="cover"></image-slot>
+          <a class="project__overlay" href="case-study.html?p=uxui"><span class="project__view">View project →</span></a>
+        </div>
+      </article>
+
+      <article class="project reveal" data-d="2">
+        <div class="project__meta">
+          <h3 class="project__title">Other Projects</h3>
+          <div class="project__tags"><span class="tag">Interior Design</span><span class="tag">2026</span></div>
+        </div>
+        <div class="project__frame">
+          <image-slot id="proj-4" placeholder="Double-click to add image" fit="cover"></image-slot>
+          <a class="project__overlay" href="Other Projects.html"><span class="project__view">View project →</span></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section section--light" id="about" data-screen-label="About">
+  <div class="inner">
+    <div class="about__grid">
+      <div>
+        <p class="eyebrow reveal">ABOUT ME</p>
+        <p class="about__lead reveal" data-d="1" style="margin-top: 26px; color: rgb(138, 133, 133)">I am a product designer passionate about creating meaningful solutions through design thinking, prototyping, and research. <span style="color:#000000">I love tackling real-world challenges by putting real-world solutions at the heart of my design process.</span></p>
+        <div class="about__body reveal" data-d="2">
+          <p>My practice combines research, creativity, and engineering thinking to solve real-world problems from human-centered product design to sustainable, future-facing concepts. I care about the details that make an experience feel achievable.</p>
+          <p>I believe good design is quiet and simple: it removes friction, respects attention, and earns trust. Every project starts with understanding the people it's for.</p>
+        </div>
+        <div class="about__cols reveal" data-d="3">
+          <div class="about__col">
+            <h4>Education</h4>
+            <ul>
+              <li>BSc in Product Design</li>
+              <li>Leaving Certificate</li>
+              <li>Junior Certificate</li>
+            </ul>
+          </div>
+          <div class="about__col">
+            <h4>Tools</h4>
+            <ul>
+              <li>Figma · KeyShot · Solidworks </li>
+              <li>Rhino · Fusion 360 ·  Procreate</li>
+              <li>Adobe CC · Vizcom Ai · Prototyping </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="about__portrait reveal" data-d="2">
+        <image-slot id="portrait" placeholder="Portrait of Milan" fit="cover"></image-slot>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section class="section section--light" id="experience" data-screen-label="Experience" style="padding-top:0">
+  <div class="inner">
+    <div class="work__head reveal" style="margin-bottom:clamp(34px,4vw,64px)">
+      <h2 class="section-title" style="font-size:clamp(36px,6vw,92px)">Experience
+&amp; Education.</h2>
+      <span class="work__count">A short timeline</span>
+    </div>
+    <div class="timeline">
+      <div class="tl-row reveal">
+        <div class="tl-row__year">2026 - Present</div>
+        <div><div class="tl-row__role">Freelance Product Designer </div><div class="tl-row__org">Dublin</div></div>
+        <div class="tl-row__desc">Led concept and prototyping for a connected oral-care device, from research synthesis to high-fidelity CMF.</div>
+        <div class="tl-row__kind">FREELANCING</div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-row__year">2025 - 2026</div>
+        <div><div class="tl-row__role">Junior Design Consultant </div><div class="tl-row__org">BoConcept - Dublin</div></div>
+        <div class="tl-row__desc">Designed bespoke interior spaces for clients with budget planning and sales advice.   </div>
+        <div class="tl-row__kind">FULL TIME</div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-row__year">2024 - 2025</div>
+        <div><div class="tl-row__role">STEAM Academy Mentor</div><div class="tl-row__org">STEAM Academy - Dublin</div></div>
+        <div class="tl-row__desc">Taught primary school children about STEM topics through interactive presentations and game play.  </div>
+        <div class="tl-row__kind">PART TIME</div>
+      </div>
+      <div class="tl-row reveal">
+        <div class="tl-row__year">2021 - 2025</div>
+        <div><div class="tl-row__role">BSc - Product Design</div><div class="tl-row__org">TUD - Dublin</div></div>
+        <div class="tl-row__desc">Foundation in design research, prototyping, CAD modeling, design ethics/law and human-centered design methods.</div>
+        <div class="tl-row__kind">Education</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section class="section section--light" id="skills" data-screen-label="Skills" style="padding-top:0">
+  <div class="inner">
+    <div class="work__head reveal" style="margin-bottom:clamp(34px,4vw,64px)">
+      <h2 class="section-title" style="font-size:clamp(36px,6vw,92px)">Capabilities.</h2>
+      <span class="work__count">07 disciplines</span>
+    </div>
+    <div class="skills__grid reveal" data-d="1">
+      <div class="skill"><span class="skill__num">01</span><div><div class="skill__name">Product Design</div><p class="skill__desc">End-to-end product thinking, from insight to shipped detail.</p></div></div>
+      <div class="skill"><span class="skill__num">02</span><div><div class="skill__name">UX / UI Design</div><p class="skill__desc">Interfaces that feel intuitive and structured, while solving user experience problems.</p></div></div>
+      <div class="skill"><span class="skill__num">03</span><div><div class="skill__name">Research</div><p class="skill__desc">Interviews, synthesis, and framing the right problem.</p></div></div>
+      <div class="skill"><span class="skill__num">04</span><div><div class="skill__name">Prototyping</div><p class="skill__desc">Fast, testable artefacts from cardboard models to high-fidelity.</p></div></div>
+      <div class="skill"><span class="skill__num">05</span><div><div class="skill__name">CAD Modeling</div><p class="skill__desc">Precise physical form and manufacturable geometry.</p></div></div>
+      <div class="skill"><span class="skill__num">06</span><div><div class="skill__name">Visual Design</div><p class="skill__desc">Typography, layout, and systems with editorial discipline.</p></div></div>
+      <div class="skill"><span class="skill__num">07</span><div><div class="skill__name">Design Strategy</div><p class="skill__desc">Aligning craft with business and human outcomes.</p></div></div>
+      <div class="skill" style="background:var(--ink);color:#fff">
+        <span class="skill__num" style="color:rgba(255,255,255,.6)">+</span>
+        <div><div class="skill__name">Let's collaborate</div><p class="skill__desc" style="color:rgba(255,255,255,.65)">Open to internships, freelance &amp; full-time roles.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="section section--dark" id="process" data-screen-label="Process">
+  <div class="inner">
+    <div class="work__head reveal">
+      <h2 class="section-title">How I Work.</h2>
+      <span class="work__count">Six stages, one loop</span>
+    </div>
+    <div class="process__grid" style="margin-top:clamp(40px,5vw,80px)">
+      <div class="step reveal" data-d="1"><span class="step__progress"></span><div class="step__index">01</div><div class="step__name">Research</div><p class="step__desc">I start by talking to people and watching how they actually do things. What they say and what they do rarely match, and the gap is usually where the project lives.</p></div>
+      <div class="step reveal" data-d="2"><span class="step__progress"></span><div class="step__index">02</div><div class="step__name">Define</div><p class="step__desc">Then I pin down the real problem. Getting this sentence right is half the project, because a sharp brief makes every later decision easier.</p></div>
+      <div class="step reveal" data-d="3"><span class="step__progress"></span><div class="step__index">03</div><div class="step__name">Ideate</div><p class="step__desc">I sketch fast and in volume. The first idea is almost never the best one, so I push past the obvious answer before choosing a direction.</p></div>
+      <div class="step reveal" data-d="1"><span class="step__progress"></span><div class="step__index">04</div><div class="step__name">Prototype</div><p class="step__desc">Then I build it, rough and early. Foam, cardboard, 3D prints. A model in your hands settles arguments a sketch never will.</p></div>
+      <div class="step reveal" data-d="2"><span class="step__progress"></span><div class="step__index">05</div><div class="step__name">Test</div><p class="step__desc">I put the work in front of real people and pay attention to what happens. Watching someone struggle with your design is humbling, and it's the fastest way to improve it.</p></div>
+      <div class="step reveal" data-d="3"><span class="step__progress"></span><div class="step__index">06</div><div class="step__name">Refine</div><p class="step__desc">The last stretch is detail work. Tuning materials, finishes and small interactions until nothing about the design feels accidental.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section section--dark" id="contact" data-screen-label="Contact">
+  <div class="inner">
+    <p class="eyebrow reveal">Get in touch</p>
+    <h2 class="contact__big reveal" data-d="1" style="margin-top:24px">LET'S BUILD
+SOMETHING
+MEANINGFUL.</h2>
+    <div class="contact__grid">
+      <div class="contact__links reveal" data-d="2">
+        <a class="clink" href="mailto:hello@milankalita.com">hello@milankalita.com<span class="arrow">↗</span></a>
+        <a class="clink" href="https://www.linkedin.com/in/milan-kalita-j022025" target="_blank" rel="noopener">LinkedIn<span class="arrow">↗</span></a>
+        <a class="clink" href="https://heyzine.com/flip-book/f6080fcf91.html" target="_blank" rel="noopener">Portfolio PDF<span class="arrow">↗</span></a>
+        <a class="clink" href="#" data-noop>Instagram<span class="arrow">↗</span></a>
+      </div>
+      <form class="form reveal" data-d="3" id="contactForm" novalidate>
+        <div class="field"></div>
+        <div class="field"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer" data-screen-label="Footer">
+  <div class="footer__name">Milan Kalita.</div>
+  <div class="footer__meta">
+    <span>Product Designer · Available 2026</span>
+    <span>© <span id="year"></span> — Designed &amp; built with care</span>
+  </div>
+</footer>
+
+<!-- tweaks mount -->
+<div id="tweaks-root"></div>
+
+<script>window.IMG_SLOT_STATE_FILE = "portfolio.state.json";</script>
+<script src="image-slot.js"></script>
+<script src="portfolio.js"></script>
+
+<!-- Tweaks (React) -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks-app.jsx"></script>
+
+</body>
+</html>

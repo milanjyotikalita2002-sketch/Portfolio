@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Project — Milan Kalita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="case-study.css" />
+<link rel="stylesheet" href="other.css" />
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cs-progress" id="progress"></div>
+
+<!-- ===================== TOP BAR ===================== -->
+<header class="cs-topbar" id="topbar">
+  <a class="cs-back" href="Other Projects.html"><span class="ar">←</span> <span class="lbl">Selected Works</span></a>
+  <div class="cs-topbar__title" id="barTitle">Project</div>
+  <div class="cs-topbar__cta">Other Projects · Milan Kalita</div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="mini-hero wrap" data-screen-label="Project Hero">
+  <p class="label reveal" data-cs="catline">Lighting Design — 2024</p>
+  <h1 class="mini-hero__title reveal" data-d="1" id="miniTitle" data-cs="title" style="margin-top:20px">Aeris</h1>
+  <p class="mini-hero__sub reveal" data-d="2" id="miniSub" data-cs="heroSub"></p>
+</section>
+
+<!-- ===================== COVER ===================== -->
+<section class="wrap" data-screen-label="Cover">
+  <div class="mini-cover-duo mini-cover-duo--single reveal" data-d="1">
+    <div class="mini-cover fig fig--flat" style="position:relative;overflow:hidden;border-radius:4px;background:var(--paper-2)">
+      <image-slot id="mini-cover" placeholder="Hero image — landscape" fit="cover"></image-slot>
+    </div>
+  </div>
+
+  <!-- condensed overview -->
+  <div class="mini-meta reveal" data-d="1">
+    <div class="mini-meta__item"><h4 data-cs="ovRoleLabel">Applied Skills</h4><p data-cs="ovRole"></p></div>
+    <div class="mini-meta__item"><h4 data-cs="ovTypeLabel">Project Type</h4><p data-cs="ovType"></p></div>
+    <div class="mini-meta__item"><h4 data-cs="ovToolsLabel">Software &amp; Equipment</h4><p data-cs="ovTools"></p></div>
+  </div>
+</section>
+
+<!-- ===================== OVERVIEW BODY ===================== -->
+<section class="cs-section wrap" data-screen-label="Overview">
+  <div class="two-col">
+    <div class="two-col__label"><p class="label reveal">Overview</p></div>
+    <div><p class="body measure reveal" data-d="1" data-cs="ovBody"></p></div>
+  </div>
+</section>
+
+<!-- ===================== APPROACH + PAIR ===================== -->
+<section class="cs-section--dark cs-section fullbleed" data-screen-label="Approach">
+  <div class="wrap">
+    <div class="two-col" style="margin-bottom:clamp(34px,4vw,60px)">
+      <div class="two-col__label"><p class="label reveal">Approach</p></div>
+      <div>
+        <p class="heading reveal" data-d="1" data-cs="s1Heading"></p>
+        <p class="body measure reveal" data-d="2" data-cs="s1Body" style="margin-top:22px"></p>
+      </div>
+    </div>
+    <div class="mini-bento reveal" data-d="1">
+      <div class="fig mini-bento__wide"><image-slot id="mini-approach1" placeholder="Process / detail image" fit="cover"></image-slot></div>
+      <div class="mini-bento__row">
+        <div class="fig"><image-slot id="mini-approach2" placeholder="Detail" fit="cover"></image-slot></div>
+        <div class="fig"><image-slot id="mini-approach3" placeholder="Detail" fit="cover"></image-slot></div>
+        <div class="fig"><image-slot id="mini-approach4" placeholder="Detail" fit="cover"></image-slot></div>
+      </div>
+      <div class="fig mini-bento__tall"><image-slot id="mini-approach5" placeholder="Process / detail image" fit="cover"></image-slot></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== OUTCOME ===================== -->
+<section class="cs-section wrap" data-screen-label="Outcome">
+  <div class="two-col" style="margin-bottom:clamp(30px,3.5vw,52px)">
+    <div class="two-col__label"><p class="label reveal" data-cs="s2HeadingLabel">Outcome</p></div>
+    <div><p class="body measure reveal" data-d="1" data-cs="s2Body"></p></div>
+  </div>
+  <div class="mini-pair reveal" data-d="1">
+    <div class="fig"><image-slot id="mini-img1" placeholder="Process / detail image" fit="cover"></image-slot></div>
+    <div class="fig"><image-slot id="mini-img2" placeholder="Process / detail image" fit="cover"></image-slot></div>
+    <div class="fig"><image-slot id="mini-img3" placeholder="Process / detail image" fit="cover"></image-slot></div>
+    <div class="fig"><image-slot id="mini-img4" placeholder="Process / detail image" fit="cover"></image-slot></div>
+  </div>
+</section>
+
+<!-- ===================== SUMMARY ===================== -->
+<section class="cs-section--dark cs-section fullbleed" data-screen-label="Summary">
+  <div class="wrap">
+    <div class="two-col" style="margin-bottom:clamp(30px,3.5vw,52px)">
+      <div class="two-col__label"><p class="label reveal">Summary</p></div>
+      <div><p class="heading reveal" data-d="1" data-cs="title" style="font-size:clamp(30px,4vw,60px)"></p></div>
+    </div>
+    <div class="mini-summary reveal" data-d="1">
+      <div class="mini-sum"><div class="mini-sum__n">01</div><p class="mini-sum__t" data-cs="sumA"></p></div>
+      <div class="mini-sum"><div class="mini-sum__n">02</div><p class="mini-sum__t" data-cs="sumB"></p></div>
+      <div class="mini-sum"><div class="mini-sum__n">03</div><p class="mini-sum__t" data-cs="sumC"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER NAV ===================== -->
+<footer class="cs-foot cs-section--dark fullbleed" data-screen-label="Next">
+  <div class="wrap">
+    <div class="cs-foot__row">
+      <a class="foot-link prev" id="footPrev" href="Other Projects.html"><span class="k">← Previous</span><span class="v">Selected Works</span></a>
+      <a class="foot-link next" id="footNext" href="Other Projects.html"><span class="k">Next project →</span><span class="v">Selected Works</span></a>
+    </div>
+    <div class="cs-foot__bottom">
+      <a class="back" href="Other Projects.html">← All selected works</a>
+      <span class="meta">Milan Kalita · Product Designer · © <span id="year"></span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Scope image-slot ids + state file + body class to the current project (?p=) -->
+<script>
+(function () {
+  var p = new URLSearchParams(location.search).get("p") || "aeris";
+  document.querySelectorAll('image-slot[id^="mini-"]').forEach(function (s) {
+    s.id = s.id.replace(/^mini-/, "mini-" + p + "-");
+  });
+  document.body.classList.add("proj-" + p);
+  // each project keeps its OWN small state file → independent + avoids the
+  // single-file save-size cap that was dropping new images
+  window.IMG_SLOT_STATE_FILE = p + ".state.json";
+})();
+</script>
+<script src="other-content.js"></script>
+<script src="image-slot.js"></script>
+<script src="mini-case.js"></script>
+</body>
+</html>

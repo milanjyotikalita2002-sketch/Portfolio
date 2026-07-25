@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Rendering — Interior Visualisation — Milan Kalita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="ai-rendering.css" />
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ===================== TOP BAR ===================== -->
+<header class="air-top" id="airTop">
+  <a class="air-top__back" href="Other Projects.html"><span class="ar">←</span> <span class="lbl">Selected Works</span></a>
+  <div class="air-top__id">AI Rendering · Interior Visualisation</div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<header class="air-hero" data-screen-label="AI Rendering — Hero">
+  <div class="air-hero__media">
+    <image-slot id="air-hero" placeholder="Hero render — full-bleed interior" fit="cover"></image-slot>
+    <div class="air-hero__cap">
+      <div class="ey"><span class="line"></span><span>Interior Design — AI Visualisation · 2026</span></div>
+      <h1 class="air-hero__title">AI <span class="it">Rendering</span></h1>
+    </div>
+    <div class="air-scrollcue"><span class="bar"></span>Scroll</div>
+  </div>
+</header>
+
+<!-- ===================== INTRO ===================== -->
+<section class="air-intro air-wrap" data-screen-label="Overview">
+  <div class="air-intro__grid">
+    <div class="air-intro__meta air-reveal" style="padding-left: clamp(24px, 4vw, 80px)">
+      <div class="row"><span class="k">Discipline</span><span class="v">Interior Design</span></div>
+      <div class="row"><span class="k">Project Type</span><span class="v">Client Project</span></div>
+      <div class="row"><span class="k">Output</span><span class="v">Photoreal Rendering</span></div>
+      <div class="row"><span class="k">Tools</span><span class="v">Vizcom</span></div>
+      <div class="row"><span class="k">Year</span><span class="v">2026</span></div>
+    </div>
+    <div>
+      <p class="air-intro__lead air-reveal" data-d="1">A client came to me for <em>inspiration and a full interior design</em> of their living space. I designed it end to end.</p>
+      <p class="air-intro__body air-reveal" data-d="2">I took this project from start to finish: the layout, the furniture selection, and the colour scheme. The one thing standing in the way was rendering. My work laptop couldn't handle traditional photoreal rendering, so I built an AI workflow around Vizcom instead, turning my raw renders into photoreal images of the finished rooms. The client got to see exactly how their living space would be transformed, without the wait.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<div class="air-gallery">
+
+  <!-- 01 · full-bleed single -->
+  <section class="air-sec" data-screen-label="The Living Space">
+    <div class="air-wrap air-marker air-reveal" style="justify-content: center"><span class="t" style="color: #000000">The L<em style="color: #000000">iving</em> Space</span></div>
+    <div class="air-bleed air-fig air-single air-reveal">
+      <image-slot id="air-1" placeholder="Wide living-space render" fit="cover"></image-slot>
+      <span class="air-fig__cap">LIVING ROOM</span>
+    </div>
+  </section>
+
+  <!-- two-up -->
+  <section class="air-sec air-wrap">
+    <div class="air-duo air-reveal">
+      <div class="air-fig"><image-slot id="air-2" placeholder="Interior view — left" fit="cover"></image-slot><span class="air-fig__cap">HALLWAY</span></div>
+      <div class="air-fig"><image-slot id="air-3" placeholder="Interior view — right" fit="cover"></image-slot><span class="air-fig__cap">COFFEE TABLE</span></div>
+    </div>
+  </section>
+
+  <!-- asymmetric split -->
+  <section class="air-sec air-wrap">
+    <div class="air-split air-reveal">
+      <div class="air-fig big"><image-slot id="air-4" placeholder="Feature render — large" fit="cover"></image-slot><span class="air-fig__cap">KITCHEN</span></div>
+      <div class="col">
+        <div class="air-fig"><image-slot id="air-5" placeholder="Detail — concrete & bronze" fit="cover"></image-slot><span class="air-fig__cap">ISLAND</span></div>
+        <div class="air-fig"><image-slot id="air-6" placeholder="Detail — material close-up" fit="cover"></image-slot><span class="air-fig__cap">DINING TABLE</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- pull quote -->
+  <section class="air-wrap air-quote" data-screen-label="Atmosphere">
+    <div class="air-reveal">
+      <span class="air-label">RAW RENDERS</span>
+    </div>
+    <p>Before And After</p>
+  </section>
+
+  <!-- full-bleed wide: before / after slider -->
+  <section class="air-sec">
+    <div class="air-bleed air-fig air-single--wide air-reveal air-ba" id="baSlider" style="--ba:50%">
+      <image-slot id="air-7" placeholder="AFTER — final render" fit="cover"></image-slot>
+      <div class="ba-before">
+        <image-slot id="air-7-before" placeholder="BEFORE — raw render (drop image here)" fit="cover"></image-slot>
+      </div>
+      <div class="ba-handle" aria-label="Drag to compare">
+        <span class="ba-line"></span>
+        <span class="ba-grip">◂ ▸</span>
+      </div>
+      <span class="ba-tag ba-tag--l">Before</span>
+      <span class="ba-tag ba-tag--r">After</span>
+    </div>
+  </section>
+
+  <!-- detail trio -->
+  <section class="air-sec air-wrap" data-screen-label="Details">
+    <div class="air-wrap air-marker air-reveal" style="padding-left: 0; padding-right: 0; justify-content: center"><span class="t" style="text-align: left">Raw Render</span></div>
+    <div class="air-trio air-reveal">
+      <div class="air-fig"><image-slot id="air-8" placeholder="Detail 1" fit="cover"></image-slot></div>
+      <div class="air-fig"><image-slot id="air-9" placeholder="Detail 2" fit="cover"></image-slot></div>
+      <div class="air-fig"><image-slot id="air-10" placeholder="Detail 3" fit="cover"></image-slot></div>
+    </div>
+  </section>
+
+  <!-- tall two-up -->
+  <section class="air-sec air-wrap">
+    <div class="air-duo air-duo--wide air-reveal">
+      <div class="air-fig"><image-slot id="air-11" placeholder="Tall interior — left" fit="cover"></image-slot></div>
+      <div class="air-fig"><image-slot id="air-12" placeholder="Tall interior — right" fit="cover"></image-slot></div>
+    </div>
+  </section>
+
+  <!-- closing full-bleed -->
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="air-foot">
+  <a class="back" href="Other Projects.html">← All selected works</a>
+  <span class="name">AI Rendering</span>
+  <span class="meta">Milan Kalita · Interior Visualisation</span>
+</footer>
+
+<script>window.IMG_SLOT_STATE_FILE = "airender.state.json";</script>
+<script src="image-slot.js"></script>
+<script src="ai-rendering.js"></script>
+</body>
+</html>
