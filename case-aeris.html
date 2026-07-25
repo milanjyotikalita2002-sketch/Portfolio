@@ -125,6 +125,7 @@
 <script>
 (function () {
   var p = new URLSearchParams(location.search).get("p") || "aeris";
+  window.MINI_PROJECT = p;
   document.querySelectorAll('image-slot[id^="mini-"]').forEach(function (s) {
     s.id = s.id.replace(/^mini-/, "mini-" + p + "-");
   });

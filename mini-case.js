@@ -9,7 +9,10 @@
   var ORDER = window.OTHER_ORDER || [];
   var P = window.OTHER_PROJECTS || {};
   var pq = new URLSearchParams(location.search).get("p");
-  var key = (pq && P[pq]) ? pq : (ORDER[0] || "aeris");
+  // each case-*.html declares its own project (window.MINI_PROJECT) so the page
+  // still shows the right project when opened without ?p=
+  var fallback = window.MINI_PROJECT || ORDER[0] || "aeris";
+  var key = (pq && P[pq]) ? pq : fallback;
   var d = P[key] || {};
 
   // derived field: "Category — Year"
