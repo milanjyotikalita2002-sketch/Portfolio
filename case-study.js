@@ -186,13 +186,17 @@
     }
     return false;
   }
+  function noExpand(slot) { try { return localStorage.getItem("noexpand:" + slot.id) === "1"; } catch (e) { return false; } }
+  function setNoExpand(slot, off) { try { off ? localStorage.setItem("noexpand:" + slot.id, "1") : localStorage.removeItem("noexpand:" + slot.id); } catch (e) {} slot.closest(".fig").classList.toggle("no-expand", off); }
   function openMenu(slot, x, y) {
     activeSlot = slot;
     var filled = slot.hasAttribute("data-filled");
+    var off = noExpand(slot);
     menu.innerHTML =
       '<button data-act="insert"><span class="i">+</span>' + (filled ? "Replace image" : "Insert image from file") + "</button>" +
       (filled ? '<button data-act="reframe">Reposition / zoom</button>' : "") +
-      (filled ? '<button data-act="expand">View large</button>' : "") +
+      (filled && !off ? '<button data-act="expand">View large</button>' : "") +
+      (filled ? '<button data-act="toggle-expand">' + (off ? "Enable enlarge" : "Disable enlarge") + "</button>" : "") +
       (filled ? '<button data-act="remove" class="danger">Remove image</button>' : "");
     menu.classList.add("is-open");
     var mw = menu.offsetWidth, mh = menu.offsetHeight;
@@ -206,6 +210,7 @@
     if (act === "insert") { var inp = fileInput(slot); if (inp) inp.click(); }
     else if (act === "reframe") { bypass = true; slot.dispatchEvent(new MouseEvent("dblclick", { bubbles: true })); }
     else if (act === "expand") { openLB(imgUrlOf(slot)); }
+    else if (act === "toggle-expand") { setNoExpand(slot, !noExpand(slot)); }
     else if (act === "remove") { var c = slot.shadowRoot && slot.shadowRoot.querySelector('[data-act="clear"]'); if (c) c.click(); }
     closeMenu();
   });
@@ -234,8 +239,9 @@
 
     function sync() { fig.classList.toggle("is-filled", slot.hasAttribute("data-filled")); }
     sync();
+    fig.classList.toggle("no-expand", noExpand(slot));
     new MutationObserver(sync).observe(slot, { attributes: true, attributeFilter: ["data-filled"] });
-    btn.addEventListener("click", function (e) { e.stopPropagation(); openLB(imgUrlOf(slot)); });
+    btn.addEventListener("click", function (e) { e.stopPropagation(); if (noExpand(slot)) return; openLB(imgUrlOf(slot)); });
 
     // suppress single-click browse so double-click is the gesture
     fig.addEventListener("click", function (e) { if (!onCtl(e)) e.stopPropagation(); }, true);

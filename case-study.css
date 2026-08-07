@@ -204,6 +204,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   pointer-events: none;
 }
 .fig.is-filled:hover .fig__zoom { opacity: 1; transform: scale(1); pointer-events: auto; }
+.fig.no-expand .fig__zoom { display: none !important; }
 .fig__zoom:hover { background: rgba(0,0,0,0.85); }
 .fig__cap { margin-top: 14px; font-size: 13px; color: var(--muted); letter-spacing: 0.01em; }
 

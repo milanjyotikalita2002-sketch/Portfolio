@@ -23,7 +23,7 @@
     ovTeamLabel: "Team", ovTeam: "Solo, guided by lecturers &amp; oral-health experts",
     ovDeliverablesLabel: "Deliverables", ovDeliverables: "Research report · Concept development · CAD &amp; technical drawings · DFMA, FMEA &amp; BOM · Look-like prototype · UI design",
 
-    chStatement: "Brushing is one of the most repeated health habits we have, and for children it is also one of the most boring.",
+    chStatement: "Brushing is one of the most repeated health habits we have and for children it is also one of the most boring.",
     chP1: "People know they should brush better. The problem is that the routine gives nothing back. No feedback, no sense of progress, nothing that makes a child want to come back to it tomorrow.",
     chP2: "Parents often undervalue baby teeth because they fall out anyway, yet early decay affects how permanent teeth come in. Kids copy the habits they see, and bad ones are hard to undo later.",
     chP3: "Design a product that makes the routine itself rewarding. Clear guidance, instant feedback, and small rewards that build a habit young users actually keep.",
@@ -75,7 +75,7 @@
     ben3: "The toothbrush holder is what makes it work. The reminder lives where the habit happens.",
 
     reflStatement: "Design the habit, and the product follows.",
-    refl1: "Talking to real users, from a seven-year-old to nursing home residents, kept the project grounded in behaviour rather than features. The insight about positive reinforcement shaped every decision after it.",
+    refl1: "Talking to real users kept the project grounded in behaviour rather than features. The insight about positive reinforcement shaped every decision after it.",
     refl2: "Testing with children changed details I would never have questioned myself, from the shape of the screen to the sound it makes.",
     refl3: "Next steps would be a working electronics prototype with the ESP32 and screen, and a longer trial to see whether the 30-day habit actually holds.",
     refl4: "Feedback that stung early on made the design better. The toothbrush holder only exists because a lecturer pointed out the product could be ignored."
@@ -95,7 +95,7 @@
     title: "Reme.",
     cat: "Specialism Project · Product Design — 2024",
     heroCopyright: "(© 2024)",
-    heroSub: "<b>A personal reading assistant for adults who want to read more.</b> REME reminds you to pick up your book, holds it open for you, and makes the time you spend reading feel calmer and more rewarding.",
+    heroSub: "<b>A personal reading assistant for adults who want to read more.</b> REME reminds you to pick up your book and makes the time you spend reading feel calmer and more rewarding.",
     heroChips: ["Industrial Design", "UX / UI", "IoT"],
     heroClient: "University · Year 3 IoT Project",
 
@@ -107,13 +107,14 @@
     ovDeliverablesLabel: "Deliverables", ovDeliverables: "UX research · CAD modeling · Physical prototyping · UI exploration",
 
     chStatement: "Adults want to read more. Their phones usually win.",
-    chP1: "Reading asks for sustained attention, and that is exactly what notifications and feeds are built to break. A book rarely gets a fair fight.",
-    chP2: "Even when people do sit down to read, an uncomfortable setup or a dim corner is often enough to cut the session short. The habit never gets the chance to settle.",
-    chP3: "Give the book a home. A calm, screen-free companion that reminds you to read, lights the page properly, and quietly rewards you for showing up.",
+    chP1: "Reading asks for sustained attention, and that is exactly what notifications and feeds are built to break.",
+    chP2: "Even when people do sit down to read, an uncomfortable setup or a distracting environment is often enough to cut the session short. The habit never gets the chance to settle.",
+    chP3: "Give the book a home. A calm, screen-free companion that reminds you to read and quietly rewards you for showing up.",
 
     rHeading: "Understanding<br />the reader",
     r1h: "Why the reading habit slips",
-    r1p: "I spoke with adults about their reading habits and watched how and where they actually read. Three things kept coming up. Distraction is the biggest enemy, the physical setup matters more than people admit, and a small sense of progress goes a long way toward coming back the next day.",
+    r1p: "I spoke with adults and students about their reading habits. During the research on how and where they actually read. Three things kept coming up. Distraction is the biggest enemy, the physical setup matters more than people admit and a small sense of progress goes a long way towards coming back the next day.",
+    r1num: "01 — Interview with a student",
     r2h: "Light, behaviour and the feel of a real book",
     r2p: "I also read into habit formation and lighting, and paid attention to why people still love physical books in the first place. The nostalgia and the feel of paper are part of the pleasure, so REME had to support the book rather than replace it.",
     rStat1n: "4", rStat1l: "core insights shaped the design brief",
@@ -125,7 +126,7 @@
     crit1t: "Minimise distraction", crit1d: "No screen to check. REME keeps your attention on the page, not on itself.",
     crit2t: "Calm environment", crit2d: "Warm ambient light and a soft form that make sitting down to read feel inviting.",
     crit3t: "Motivation", crit3d: "Gentle prompts and small rewards that nudge without nagging.",
-    crit4t: "Ergonomics", crit4d: "A holder that keeps the book open and comfortable so your hands can rest.",
+    crit4t: "Ergonomics", crit4d: "A holder that keeps the book rested and in an open environment.",
     crit5t: "Nostalgia", crit5d: "Built for physical books, because the paper is half the point.",
     crit6t: "Manufacturability", crit6d: "Designed to actually be made, with laser cut and 3D printed parts.",
 
@@ -173,7 +174,7 @@
     heroCopyright: "(© 2025)",
     heroClient: "Studio 401 · Group Project",
 
-    ovBody: "The brief came from an Engineers Without Borders competition: propose an innovative, low-complexity solution that lines up with the UN Sustainability Goals. Our team of four chose Kameswaram, a fishing and farming village of around 5,600 people in Tamil Nadu. Decades of pesticide runoff, saline groundwater and repeated disasters, including the 2004 tsunami and Cyclone Gaja in 2018, have worn the soil down badly. We kept asking ourselves what a farmer there could actually get hold of, and the answer shaped everything. The kit we designed tests soil texture and health using a recycled glass jar, water and a printed guide. Nothing else.",
+    ovBody: "The brief came from an Engineers Without Borders competition: propose an innovative, low-complexity solution that lines up with the UN Sustainability Goals. Our team of four chose Kameswaram, a fishing and farming village of around 5,600 people in Tamil Nadu. Decades of pesticide runoff, saline groundwater and repeated disasters, including the 2004 tsunami and Cyclone Gaja in 2018, have worn the soil down badly. We kept asking ourselves what a farmer there could actually get hold of, and the answer shaped everything. The kit we designed tests soil texture and health using a recycled glass jar, water and a printed guide. Nothing else. On the team side, I split the work into specific tasks and managed our time and organisation. I ran the interviews myself, and took the lead on the packaging design and the storyboard.",
     ovRoleLabel: "My Role", ovRole: "Research, Concept Development, Prototyping &amp; Testing",
     ovDurationLabel: "Team", ovDuration: "Minju Baik, Ezra Acheson, Chris Gilmer &amp; Milan Kalita",
     ovToolsLabel: "Tools", ovTools: "Figma · Blender · Cardboard &amp; Glass Prototyping",
@@ -183,15 +184,15 @@
     chStatement: "Good soil is the foundation of Kameswaram's economy, and its farmers have no easy way to test it.",
     chP1: "Kameswaram's fertile land has been degraded by decades of excessive fertiliser and pesticide use, saline groundwater, and repeated natural disasters. The 2004 tsunami and 2018 Cyclone Gaja left farmers with poor yields and few reliable freshwater sources.",
     chP2: "Most farmers in the region have no easy way to know what state their soil is in. So fertiliser gets overused, crops get planted in ground that doesn't suit them, and chances for more resilient farming slip by.",
-    chP3: "Our answer was a soil testing kit that needs no electricity and no training. If a farmer can fill a jar with water, they can read their soil, pick better crops, and farm more sustainably.",
+    chP3: "Our answer was a soil testing kit that needs no electricity and no training. If a farmer can fill a jar with water they can read their soil, pick better crops, and farm more sustainably.",
 
     rHeading: "Understanding The<br />Land And Its People",
     r1h: "Local voices confirmed the region's fragility",
-    r1p: "We interviewed a design student from Kerala, the neighbouring state, and the problems she described sounded exactly like Kameswaram's. Saltwater corroding everything, rains you can't predict, heavy pesticide use, and nowhere for waste to go.",
+    r1p: "I interviewed two design students from Kerala which is the neighbouring state from Tamil Nadu, and the problems they described sounded exactly like Kameswaram's. Saltwater corroding everything, rains you can't predict, heavy pesticide use, and nowhere for waste to go.",
     r2h: "Soil quality underpins the whole economy",
     r2p: "The desk research kept arriving at the same point. Fertile soil drives crop yield, food security, biodiversity and climate resilience. Meanwhile runoff, erosion and salinity came up again and again as the region's most urgent soil problems.",
     rStat1n: "5,600", rStat1l: "residents of Kameswaram relying on farming &amp; fishing",
-    rStat2n: "2004 &amp; 2018", rStat2l: "the tsunami and Cyclone Gaja events that devastated the region",
+    rStat2n: "2004", rStat2l: "and in 2018 the tsunami and Cyclone Gaja events that devastated the region",
     rStat3n: "6", rStat3l: "identified soil problems, from nutrient depletion to salinity",
     rStat4n: "9", rStat4l: "existing organic solutions benchmarked, from biochar to mulching",
 
@@ -204,7 +205,7 @@
     crit6t: "Understanding", crit6d: "Many farmers lack the knowledge or tools to monitor and improve their soil's health.",
 
     ideaHeading: "From Soil To<br />Ocean Waste",
-    ideaBody: "We started by mind mapping around soil, erosion and the seasons, and the map kept growing outwards into noise, air pollution, waste build-up and contaminated drinking water. Early concepts went in every direction. Fertiliser made from fish waste, tools cut from coconut shells, products built out of reclaimed ocean plastic. In the end the simplest idea won: a low-tech kit that tells a farmer what their soil actually is.",
+    ideaBody: "We started by mind mapping around soil, erosion and the seasons, and the map kept growing outwards into noise, air pollution, waste build-up and contaminated drinking water. Early concepts went in every direction. Fertiliser made from fish waste, tools cut from coconut shells and products built out of reclaimed ocean plastic. In the end the simplest idea won: a low-tech kit that tells a farmer what their soil actually is.",
 
     devHeading: "Testing The<br />Sediment Jar Method",
     devATag: "Sediment Test", devAtext: "Shake soil and water in a jar, leave it overnight, and it settles into sand, silt and clay layers you can measure.",
@@ -216,7 +217,7 @@
     cadBody: "Before a physical kit existed, we rendered the jar in Blender with its sand, silt, clay and water layers, alongside the triangular classification map. The renders did a lot of work in explaining the concept quickly.",
 
     protoHeading: "Cardboard,<br />Glass &amp; Testing",
-    p1phase: "Sample collection", p1h: "Testing real soil samples", p1p: "We pulled soil samples from all over the TU Dublin Grangegorman campus so the method would be proven against a proper range of soil types, not just one lucky patch.",
+    p1phase: "Sample collection", p1h: "Testing real soil samples", p1p: "We pulled soil samples from all over the TU Dublin Grangegorman campus so the method would be proven against a proper range of soil types.",
     p2phase: "Sediment &amp; pH tests", p2h: "Two simple experiments", p2p: "The sediment test (soil and water, left overnight) and the alkalinity test (soil, water and vinegar) both worked with no specialist tools at all. That was the whole point, and it held.",
     p3phase: "Prototyping", p3h: "Cardboard ruler &amp; soil map", p3p: "A cardboard ruler measures each settled layer, and the triangular map turns those numbers into a soil type. We prototyped it all in cardboard so it stays cheap to cut and easy to carry.",
 
@@ -230,12 +231,12 @@
 
     ben1: "A farmer can test their soil with a recycled glass jar, water and a printed guide. No electricity, no lab, no training.",
     ben2: "After mentor feedback we added a reusable digital pH stick and a bilingual English and Tamil collection guide, so the results are clearer and more accurate.",
-    ben3: "Everything in the kit is something Kameswaram already has. Glass, cardboard, water. That is what makes it genuinely deployable rather than just a nice concept.",
+    ben3: "Everything in the kit is something Kameswaram already has. Glass, cardboard and water for example. That is what makes it genuinely deployable rather than just a nice concept.",
 
     reflStatement: "Designing For People.",
     refl1: "We never visited Kameswaram, so the research had to carry us. Grounding every choice in real sources and a firsthand interview kept the concept specific instead of generic.",
-    refl2: "Our first instincts were technical, sensors and electronics. Understanding what the village actually has pushed us toward the jar, the water and the chart, and the design got better every step of the way there.",
-    refl3: "The pH stick and the bilingual guide both came out of mentor critique. The obvious next step is getting the kit into the hands of farmers in Kameswaram and learning from what they do with it.",
+    refl2: "Our first instincts were technical, sensors and electronics. Understanding what the village actually has pushed us toward the jar, the water and the chart. Which in long term is more beneficial for the local community.",
+    refl3: "The pH stick and the bilingual guide both came out of mentor critique. The obvious next step is getting the kit into the hands of farmers in Kameswaram and learning from results from the initial testing in Tamil Nadu",
     refl4: "Designing for someone else's context means designing with their materials and constraints, not ours. The whole kit had to work with what is already lying around."
   });
 
