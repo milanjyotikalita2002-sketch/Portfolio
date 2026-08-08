@@ -66,6 +66,13 @@
   // go still — better to reject than surprise.
   const ACCEPT = ['image/png', 'image/jpeg', 'image/webp', 'image/avif'];
 
+  // Editing requires the omelette authoring runtime. On a published static host
+  // (GitHub Pages, share links) window.omelette is absent, so every mutating
+  // affordance below — browse, drag-drop, replace, remove, reframe — is inert
+  // and the slots are display-only. Checked at the point of use rather than
+  // cached, so consumers can't get a stale answer from load order.
+  const canEdit = () => !!(window.omelette && window.omelette.writeFile);
+
   // ── Shared sidecar store ────────────────────────────────────────────────
   // One fetch + immediate write-on-change for every <image-slot> on the
   // page. Reads via fetch() so viewing works anywhere the HTML and sidecar
@@ -274,8 +281,9 @@
       this._subFn = () => this._render();
       // Shadow-DOM listeners live with the shadow DOM — bound once here so
       // disconnect/reconnect (e.g. React remount) doesn't stack handlers.
-      this._empty.addEventListener('click', () => this._input.click());
+      this._empty.addEventListener('click', () => { if (canEdit()) this._input.click(); });
       root.addEventListener('click', (e) => {
+        if (!canEdit()) return;
         const act = e.target && e.target.getAttribute && e.target.getAttribute('data-act');
         if (act === 'replace') { this._exitReframe(true); this._input.click(); }
         if (act === 'clear') {
@@ -452,6 +460,10 @@
     // handleEvent — one listener object for all four drag events keeps the
     // add/remove symmetric and the depth counter correct.
     handleEvent(e) {
+      // Read-only when published: let the drag fall through to the browser so a
+      // visitor dropping a file just gets the default behaviour, not a swapped
+      // portfolio image.
+      if (!canEdit()) return;
       if (e.type === 'dragenter' || e.type === 'dragover') {
         // Without preventDefault the browser never fires 'drop'.
         e.preventDefault();
@@ -474,6 +486,7 @@
     }
 
     async _ingest(file) {
+      if (!canEdit()) return;   // backstop: nothing reaches the store when published
       this._setError(null);
       if (!file || ACCEPT.indexOf(file.type) < 0) {
         this._setError('Drop a PNG, JPEG, WebP, or AVIF image.');
@@ -600,9 +613,12 @@
       this._ring.style.display = mask ? 'none' : '';
 
       // Controls and reframe entry gate on this so share links stay read-only.
-      const editable = !!(window.omelette && window.omelette.writeFile);
+      const editable = canEdit();
       this.toggleAttribute('data-editable', editable);
       this._sub.style.display = editable ? '' : 'none';
+      // No browse affordance when published — the click handler is gated too,
+      // this just stops an empty slot advertising itself as clickable.
+      this._empty.style.cursor = editable ? '' : 'default';
 
       // Content. The sidecar is also writable by the agent's write_file
       // tool, so its value isn't guaranteed canvas-originated — only accept

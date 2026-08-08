@@ -130,6 +130,7 @@
       fig.addEventListener("dblclick", function (e) {
         if (bypass) { bypass = false; return; }
         if (onCtl(e)) return;
+        if (!slot.hasAttribute("data-editable")) return;
         e.preventDefault(); e.stopPropagation();
         openMenu(pickSlot(e), e.clientX, e.clientY);
       });

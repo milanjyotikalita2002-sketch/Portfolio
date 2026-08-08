@@ -219,6 +219,7 @@
         if (onCtl(e)) return;
         var slot = frame.querySelector("image-slot");
         if (!slot) return;
+        if (!slot.hasAttribute("data-editable")) return;  // published: no edit menu
         e.preventDefault();
         e.stopPropagation();
         open(slot, e.clientX, e.clientY);
