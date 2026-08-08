@@ -194,7 +194,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .fig[data-ar="21-9"] { aspect-ratio: 21 / 9; }
 .fig[data-ar="2-1"] { aspect-ratio: 2 / 1; }
 
-/* expand-to-lightbox button (only on filled, on hover) */
+/* expand-to-lightbox button (only on filled + editable, on hover).
+   Published pages never get .is-editable, so visitors see the framed
+   image only — there is no enlarged copy to open. */
 .fig__zoom {
   position: absolute; top: 12px; right: 12px; z-index: 3;
   width: 40px; height: 40px; border-radius: 50%;
@@ -203,7 +205,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   opacity: 0; transform: scale(0.9); transition: opacity 0.3s var(--ease), transform 0.3s var(--ease), background 0.3s var(--ease);
   pointer-events: none;
 }
-.fig.is-filled:hover .fig__zoom { opacity: 1; transform: scale(1); pointer-events: auto; }
+.fig.is-filled.is-editable:hover .fig__zoom { opacity: 1; transform: scale(1); pointer-events: auto; }
 .fig.no-expand .fig__zoom { display: none !important; }
 .fig__zoom:hover { background: rgba(0,0,0,0.85); }
 .fig__cap { margin-top: 14px; font-size: 13px; color: var(--muted); letter-spacing: 0.01em; }

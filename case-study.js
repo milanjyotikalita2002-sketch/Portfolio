@@ -152,8 +152,12 @@
     return src && /^data:image\//.test(src) ? src : (im && src ? src : null);
   }
 
+  // Single choke point for the lightbox. Outside the omelette authoring
+  // runtime there is no enlarged view at all, whatever calls this.
+  function canEdit() { return !!(window.omelette && window.omelette.writeFile); }
+
   function openLB(url) {
-    if (!url) return;
+    if (!url || !canEdit()) return;
     lbImg.src = url;
     lb.classList.add("is-open");
     lb.setAttribute("aria-hidden", "false");
@@ -237,11 +241,21 @@
       '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>';
     fig.appendChild(btn);
 
-    function sync() { fig.classList.toggle("is-filled", slot.hasAttribute("data-filled")); }
+    function sync() {
+      fig.classList.toggle("is-filled", slot.hasAttribute("data-filled"));
+      // Enlarging is an authoring affordance: on the published site the framed
+      // image is the only one a visitor can see.
+      fig.classList.toggle("is-editable", slot.hasAttribute("data-editable"));
+    }
     sync();
     fig.classList.toggle("no-expand", noExpand(slot));
-    new MutationObserver(sync).observe(slot, { attributes: true, attributeFilter: ["data-filled"] });
-    btn.addEventListener("click", function (e) { e.stopPropagation(); if (noExpand(slot)) return; openLB(imgUrlOf(slot)); });
+    new MutationObserver(sync).observe(slot, { attributes: true, attributeFilter: ["data-filled", "data-editable"] });
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      if (!slot.hasAttribute("data-editable")) return;
+      if (noExpand(slot)) return;
+      openLB(imgUrlOf(slot));
+    });
 
     // suppress single-click browse so double-click is the gesture
     fig.addEventListener("click", function (e) { if (!onCtl(e)) e.stopPropagation(); }, true);
